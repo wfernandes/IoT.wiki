@@ -1,4 +1,3 @@
-# Thoughts on Deployment
 
 I just want to jot down some thoughts/ideas on how I would like to deploy this system.
 
