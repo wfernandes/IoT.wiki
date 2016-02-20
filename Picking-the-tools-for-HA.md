@@ -1,0 +1,22 @@
+#Picking the tools for HA
+
+This page contains my thought process in picking a tool for setting up highly available notification processors.
+
+The main contenders in my mind at the time of writing this wiki is ETCD, Consul & Serf.
+
+###Serf
+
+[Serf](https://www.serfdom.io/intro/index.html) is a tool built by HashiCorp to solve some distributed system problems.
+
+* Cluster Membership
+* Failure Detection at node level
+  * Will let you know if the VM is down but not necessarily if the service is not running. Technically it only checks to see if the Serf agent is running.
+* Lightweight 
+  * 5-10MB of memory
+* UDP Messages
+* Eventually Consistent
+  * more highly available that strongly consistent systems
+  * possible return of outdated values
+  * every read will succeed
+* AP system
+  * Will continue to function in most circumstances
