@@ -20,3 +20,13 @@ The main contenders in my mind at the time of writing this wiki is ETCD, Consul 
   * every read will succeed
 * AP system
   * Will continue to function in most circumstances
+
+###Consul
+
+* Health Checking
+  * It can be used at a service level rather than the node level. That is, is the notification processor running on the VM.
+  * It is flexible and robust.
+* Key/Value Store
+  * Can be used for leader election
+* Service Discovery
+  * It could be used to _provide_ a service like MQTT thus allowing the sensor and notification processors to _discover_ it.
