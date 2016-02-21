@@ -30,3 +30,16 @@ The main contenders in my mind at the time of writing this wiki is ETCD, Consul 
   * Can be used for leader election
 * Service Discovery
   * It could be used to _provide_ a service like MQTT thus allowing the sensor and notification processors to _discover_ it.
+
+
+###ETCD
+
+* Agentless
+* Leader election
+* Distributed Locking
+* Currently familiar
+  * Since I'm using it at work
+
+## Other Thoughts
+
+At the time of writing this, the notification processors hold state, unfortunately. The NP needs to know when was the last time it sent a notification event for a particular sensor as part of its rate limiting feature.
